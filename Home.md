@@ -65,7 +65,9 @@ Sure! Let’s break down the detailed explanation of the **Technical Details** i
 
 ---
 
-### 4. Technical Details - Part 1: Overview
+### 4. Technical Details:
+
+Part 1: Overview
 
 The **Technical Details** section of the `SortingAlgorithmsVisualizer` class provides a comprehensive look into its implementation. This includes the class structure, key components, methods, and dependencies. Each part is detailed to help understand how the application works internally.
 
